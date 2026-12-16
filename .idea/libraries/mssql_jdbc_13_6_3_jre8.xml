@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mssql-jdbc-13.6.3.jre8">
+    <CLASSES>
+      <root url="jar://D:/sqljdbc_13.6/enu/jars/mssql-jdbc-13.6.3.jre8.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
